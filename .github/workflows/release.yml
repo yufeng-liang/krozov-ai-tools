@@ -346,7 +346,7 @@ jobs:
             ${{ steps.pack.outputs.mcpb_path }}
             ${{ steps.pack.outputs.mcpb_sha256_path }}
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 7
 
   # ---------------------------------------------------------------------------
   # attest -- provenance is minted BEFORE publication (D3): an attestation over
