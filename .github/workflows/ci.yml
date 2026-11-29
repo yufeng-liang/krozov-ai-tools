@@ -583,6 +583,7 @@ jobs:
            github.event.pull_request.head.repo.full_name == github.repository)
         name: Upload bundle artifact
         uses: actions/upload-artifact@v7
+          retention-days: 7
         with:
           name: mcpb-bundle
           path: |
